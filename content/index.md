@@ -1,7 +1,7 @@
 ---
 title: Digital Garden
 ---
-This vault is *another* attempt to document and structure some of [[My Projects|my projects]], [[My Websites|websites]], smaller events and ideas from [[About the blog|blog]] and a general overview of events in my life from [[My Diary|my diary]] plus some experiences in my [[Leisure|leisure time]] into **one** cohesive place. Over time I want to include some [[Travel history|travel stories]]. As of 2026/04/24 this vault has 146 md and 437 files total. These contain 69181 words, it would take 4h21 to read all.
+This vault is *another* attempt to document and structure some of [[My Projects|my projects]], [[My Websites|websites]], smaller events and ideas from [[About the blog|blog]] and a general overview of events in my life from [[My Diary|my diary]] plus some experiences in my [[Leisure|leisure time]] into **one** cohesive place. Over time I want to include some [[Travel history|travel stories]]. As of 2026/12/16 this vault has 146 md and 437 files total. These contain 74,698 words, it would take 4h41 to read all.
 
 Here are a few highlights from the 5 categories:
 ## 1. [[My Projects]]
@@ -22,7 +22,7 @@ Apart from these 4 websites I had the following domains for some time: More deta
 
 ## 3. [[Travel history]]
 It is good from time to time to reflect on the good things one received in life. That is certainly true for journeys to remote places and time with friends. Both the travel itself as time remembering can fill us with gratitude.<br />
-<img src="Diary/files/1x1.png" width="20%"><img src="Travel/files/2026-01-01_travelhistory.png" width="60%"><br />
+<img src="Diary/files/1x1.png" width="10%"><img src="Travel/files/2026-12-16_travelhistory.svg" width="80%"><br />
 Documenting my travels was already a part of my first edition of [[saiht.de]] in 1999. For the trip to Asia in 1998 I bought a book with black pages, since the contrast to the images let them appear more vibrant. A lot has happened since then. Like travelling by [[Motorbike in Vietnam]].
 ### [[Leisure]]
 Many of my leisure activities include travelling with friends. That's why this part is included here. It includes [[Hiking in Vietnam]], 
