@@ -28,6 +28,13 @@ jobs:
         run: npm ci
       - name: Build Quartz
         run: npx quartz build
+      - name: Generate /api/v1/status.json
+        uses: kreier/status-api/.github/actions/generate-status@main
+        with:
+          site_dir: 'public'
+          build_type: 'quartz'
+          source_path: 'content'
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
